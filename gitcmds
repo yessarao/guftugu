@@ -1,0 +1,8 @@
+git init
+git status
+git add
+git commit -m "message"
+git log
+git show
+git remote add origin URL
+git push -u origin
